@@ -1,0 +1,58 @@
+.img{
+    background-image: url(HR\ ride.JPG);
+    background-repeat: no-repeat;
+    height: 30hx;
+    padding: 50px;
+}
+.text{
+    
+    background-color: rgb(208, 17, 17);
+    opacity: 0.6;
+    border: 2px solid rgb(19, 147, 32); 
+}
+
+.text , p{
+   
+    padding: 50px;
+    text-align: center;
+
+    
+    
+}
+.container{
+    background-color: rgb(142, 211, 13);
+    display: inline-flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    margin-top: 20px;
+}
+.container div{
+    background-color: rgb(238, 127, 7);
+    margin: 30px;
+    padding: 20px;
+}
+.container-2{
+    background-color: rgb(180, 13, 154);
+    display: inline-flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    margin-top: 20px;
+}
+.container-2 div{
+    background-color: beige;
+    margin: 30px;
+    padding: 20px;
+}
+
+.container-3{
+    background-color: rgb(21, 203, 236);
+    display: inline-flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.container-3 div{
+    background-color: rgb(201, 18, 149);
+    margin: 30px;
+    padding: 20px;
+}
